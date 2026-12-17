@@ -196,7 +196,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
             "org.typelevel" %% "cats-effect" % CatsEffect3V,
             "org.typelevel" %% "cats-effect-testkit" % CatsEffect3V % Test,
             "com.twitter" %% "util-core" % v,
-            "org.scalameta" %% "munit" % "1.3.6" % Test,
+            "org.scalameta" %% "munit" % "1.3.7" % Test,
             "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
             "org.typelevel" %% "scalacheck-effect-munit" % "2.1.0" % Test,
           ) ++ (if (scalaVersion.value.startsWith("2")) scala2CompilerPlugins else Nil)
@@ -219,7 +219,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
             "org.typelevel" %% "cats-tagless-macros" % CatsTaglessV % Test,
             // matches the slf4j-api 1.7.x that Finagle puts on the test classpath, silencing its "no binding" warning
             "org.slf4j" % "slf4j-nop" % "1.7.36" % Test,
-            "org.scalameta" %% "munit" % "1.3.6" % Test,
+            "org.scalameta" %% "munit" % "1.3.7" % Test,
             "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
           ) ++ (if (scalaVersion.value.startsWith("2")) scala2CompilerPlugins else Nil)
         },
@@ -258,7 +258,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
             "org.typelevel" %% "cats-tagless-macros" % CatsTaglessV % Test,
             // matches the slf4j-api 1.7.x that Finagle puts on the test classpath, silencing its "no binding" warning
             "org.slf4j" % "slf4j-nop" % "1.7.36" % Test,
-            "org.scalameta" %% "munit" % "1.3.6" % Test,
+            "org.scalameta" %% "munit" % "1.3.7" % Test,
             "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test,
             "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
             "org.typelevel" %% "scalacheck-effect-munit" % "2.1.0" % Test,
@@ -293,7 +293,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
             "org.typelevel" %% "otel4s-oteljava-trace-testkit" % Otel4sV % Test,
             // matches the slf4j-api 1.7.x that Finagle puts on the test classpath, silencing its "no binding" warning
             "org.slf4j" % "slf4j-nop" % "1.7.36" % Test,
-            "org.scalameta" %% "munit" % "1.3.6" % Test,
+            "org.scalameta" %% "munit" % "1.3.7" % Test,
             "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
             "org.typelevel" %% "scalacheck-effect-munit" % "2.1.0" % Test,
           ) ++ (if (scalaVersion.value.startsWith("2")) scala2CompilerPlugins else Nil)
@@ -317,7 +317,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
           "org.http4s" %%% "http4s-ember-server" % Http4sV % Test,
           "org.http4s" %%% "http4s-ember-client" % Http4sV % Test,
           "org.typelevel" %%% "cats-effect-testkit" % CatsEffect3V % Test,
-          "org.scalameta" %%% "munit" % "1.3.6" % Test,
+          "org.scalameta" %%% "munit" % "1.3.7" % Test,
           "org.typelevel" %%% "munit-cats-effect" % "2.2.1" % Test,
           "org.typelevel" %%% "scalacheck-effect-munit" % "2.1.0" % Test,
         ) ++ (if (scalaVersion.value.startsWith("2")) scala2CompilerPlugins else Nil)
@@ -342,7 +342,7 @@ object AsyncUtilsBuildPlugin extends AutoPlugin {
         moduleName := name.value + s"-$v",
         libraryDependencies ++= Seq(
           "ch.epfl.scala" %% "scalafix-core" % _root_.scalafix.sbt.BuildInfo.scalafixVersion,
-          "org.scalameta" %% "munit" % "1.3.6" % Test,
+          "org.scalameta" %% "munit" % "1.3.7" % Test,
           "com.eed3si9n.expecty" %% "expecty" % "0.17.1" % Test,
         ),
         scalacOptions ~= {
